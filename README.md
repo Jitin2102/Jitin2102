@@ -1,28 +1,28 @@
-<!-- ============================== HEADER ============================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=240&section=header&text=Jitin%20Kumar&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Backend%20Engineer%20%7C%20Data%20Science&descAlignY=60&descSize=18" width="100%" alt="Jitin Kumar"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C0D1B,30:1F1F38,60:FF2D95,82:FF7A2F,100:5CE1E6&height=250&section=header&text=JITIN%20KUMAR&fontSize=68&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20DEVELOPER%20%7C%20BACKEND%20ENGINEER%20%7C%20DATA%20SCIENCE&descAlignY=60&descSize=17&font=Righteous" width="100%" alt="Jitin Kumar — AI/ML Developer"/>
 
 <a href="https://github.com/Jitin2102">
-<img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&height=50&lines=Building+AI+from+data+to+deployment;Machine+Learning+and+Data+Science;Python+%7C+FastAPI+%7C+Scikit-Learn;Applied+AI+for+Climate+and+Education" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=22&duration=3200&pause=1200&color=FF9B9B&center=true&vCenter=true&width=900&height=50&lines=Building+AI+from+data+to+deployment;Machine+Learning+and+Data+Science;Python+%7C+FastAPI+%7C+Scikit-Learn;Applied+AI+for+Climate+and+Education" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<a href="https://github.com/Jitin2102"><img src="https://img.shields.io/badge/GitHub-Jitin2102-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/jitin2102"><img src="https://img.shields.io/badge/LinkedIn-Jitin%20Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:jitinkuietkanpur@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://skill-green.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-SkillGreen-00C853?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/Jitin2102"><img src="https://img.shields.io/badge/GitHub-Jitin2102-242236?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/jitin2102"><img src="https://img.shields.io/badge/LinkedIn-Jitin%20Kumar-FF4F87?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:jitinkuietkanpur@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-FF6B8A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://skill-green.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-SkillGreen-19C6C2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://hub.xerj.org/contributors/Jitin2102"><img src="https://hub.xerj.org/contributors/Jitin2102/badge.svg" alt="XERJ Corpus Hub contributor"/></a>
 
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/Status-Open%20to%20internships-2EA043?style=flat-square"/>
+<img src="https://img.shields.io/badge/Status-Open%20to%20internships-19C6C2?style=flat-square"/>
 <img src="https://img.shields.io/github/followers/Jitin2102?style=flat-square&logo=github&label=Followers"/>
 
 <br/><br/>
 
-**[About](#about)** &nbsp;|&nbsp; **[Impact](#impact)** &nbsp;|&nbsp; **[Experience](#experience)** &nbsp;|&nbsp; **[Projects](#projects)** &nbsp;|&nbsp; **[Open Source](#open-source)** &nbsp;|&nbsp; **[Skills](#skills)** &nbsp;|&nbsp; **[Stats](#stats)** &nbsp;|&nbsp; **[Contact](#contact)**
+
+**[About](#about)** &nbsp;·&nbsp; **[Skills](#skills)** &nbsp;·&nbsp; **[Projects](#projects)** &nbsp;·&nbsp; **[Experience](#experience)** &nbsp;·&nbsp; **[Open Source](#open-source)** &nbsp;·&nbsp; **[Impact](#impact)** &nbsp;·&nbsp; **[Activity](#stats)** &nbsp;·&nbsp; **[Certifications](#certifications)** &nbsp;·&nbsp; **[Contact](#contact)**
 
 </div>
 
@@ -46,7 +46,7 @@ role:        AI/ML Developer, Backend Engineer
 education:   B.Tech CSE (AI)
 university:  CSJM University (UIET), Kanpur
 period:      Aug 2024 - Jun 2028
-cgpa:        8.71 / 10  
+cgpa:        8.71 / 10
 core_stack:  Python, FastAPI, Scikit-Learn
 domains:     ML, NLP, Data Science, Applied AI
 seeking:     Internships in applied AI / ML
@@ -74,82 +74,64 @@ seeking:     Internships in applied AI / ML
 
 ---
 
-<a name="impact"></a>
+<a name="skills"></a>
 
-## Impact in Numbers
+## Skills
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/400%2B-LeetCode%20problems-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-<img src="https://img.shields.io/badge/94.75%25-Model%20accuracy-1F6FEB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/70%2B-Hours%20of%20climate%20AI-2EA043?style=for-the-badge"/>
+**Languages and Core Tools**
 
-<img src="https://img.shields.io/badge/40%25-Faster%20data%20handling-DA3633?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/25%25-Fewer%20data%20inconsistencies-D29922?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/20%25-Shorter%20training%20time-0A66C2?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,linux,vscode" />
 
-<img src="https://img.shields.io/badge/5%2C700%2B-Lines%20contributed%20to%20XERJ-8957E5?style=for-the-badge"/>
+**Machine Learning and AI**
+
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/NLP-412991?style=for-the-badge&logo=googletranslate&logoColor=white"/>
+<img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+
+**Data and Visualisation**
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
+
+**Backend, Web and Deployment**
+
+<img src="https://skillicons.dev/icons?i=fastapi,react,vite,postgres,docker,aws,vercel,html,css" />
 
 </div>
 
----
-
-<a name="experience"></a>
-
-## Experience
-
 ```mermaid
-flowchart LR
-    A["AWS APAC Solutions<br/>Architecture<br/>Jan 2025"] --> B["ML Intern<br/>TechKriti, IIT Kanpur<br/>Jan - Feb 2025"]
-    B --> C["Data Science Intern<br/>Tamizhan Skills<br/>Jun - Jul 2025"]
-    C --> D["Green Skills and Applied AI<br/>1M1B<br/>Jun - Aug 2026"]
-    D --> E["Next internship"]
-    style D fill:#1F6FEB,color:#ffffff,stroke:#1F6FEB
-    style E stroke-dasharray: 5 5
+mindmap
+  root((Jitin Kumar))
+    Machine Learning
+      Predictive Modelling
+      Feature Engineering
+      Random Forest
+      Linear Regression
+      NLP
+      Model Evaluation
+    Backend
+      FastAPI
+      Pydantic
+      REST APIs
+      PostgreSQL
+    Frontend
+      React
+      Vite
+    Deployment
+      Docker
+      AWS
+      Vercel
+      Render
+    Data
+      NumPy
+      Pandas
+      Plotly
 ```
-
-<details open>
-<summary><b>Green Skills &amp; Applied AI for Climate Action Intern</b> &nbsp;|&nbsp; 1M1B &nbsp;|&nbsp; <code>Jun 2026 - Aug 2026</code></summary>
-<br/>
-
-- Programme run with *Microsoft Elevate*, *MeitY Startup Hub* and *UP Pragya*.
-
-- Completed **70+ hours** of training in AI for climate action and green skills.
-- Built and deployed **SkillGreen**, an ESG career-readiness prediction platform, using **FastAPI, Scikit-Learn and React**.
-- Built the frontend for **authentication, resume workflows and skill-gap analysis**, later contributed to the **XERJ Corpus Hub**.
-- Extending the backend with **resume parsing and model explainability**.
-
-</details>
-
-<details>
-<summary><b>Data Science &amp; Analytics Intern</b> &nbsp;|&nbsp; Tamizhan Skills &nbsp;|&nbsp; <code>Jun 2025 - Jul 2025</code></summary>
-<br/>
-
-- Worked across the complete data workflow on **5+ datasets**.
-- Reduced dataset inconsistencies by about **25%** through outlier detection and missing-value handling.
-- Reduced data-handling time by about **40%** with vectorised NumPy operations.
-- Built **3 interactive Plotly dashboards** for data-driven analysis.
-
-</details>
-
-<details>
-<summary><b>Machine Learning Intern</b> &nbsp;|&nbsp; TechKriti, IIT Kanpur &nbsp;|&nbsp; <code>Jan 2025 - Feb 2025</code></summary>
-<br/>
-
-- Built **2 supervised learning models**: an NLP classifier and a regression model.
-- Reduced training time by about **20%** through feature selection and efficient Scikit-Learn preprocessing.
-- Ranked **Top 3** in the internal showcase and presented results to an **IIT Kanpur faculty panel**.
-
-</details>
-
-<details>
-<summary><b>AWS APAC Solutions Architecture Virtual Program</b> &nbsp;|&nbsp; Forage &nbsp;|&nbsp; <code>Jan 2025</code></summary>
-<br/>
-
-- Designed a scalable **AWS Elastic Beanstalk** hosting architecture for a simulated client requirement.
-- Presented the technical recommendation clearly to a non-technical audience.
-
-</details>
 
 ---
 
@@ -173,8 +155,8 @@ flowchart LR
 
 <div align="center">
 
-<a href="https://github.com/Jitin2102/SkillGreen"><img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://skill-green.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-00C853?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/Jitin2102/SkillGreen"><img src="https://img.shields.io/badge/Repository-242236?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://skill-green.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-19C6C2?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 <a href="https://hub.xerj.org/contributors/Jitin2102"><img src="https://hub.xerj.org/contributors/Jitin2102/badge.svg" alt="XERJ Corpus Hub contributor"/></a>
 
 </div>
@@ -189,8 +171,8 @@ flowchart LR
     B --> D[("PostgreSQL<br/>Render")]
     M --> B
     B --> F
-    style F fill:#1F6FEB,color:#ffffff,stroke:#1F6FEB
-    style B fill:#2EA043,color:#ffffff,stroke:#2EA043
+    style F fill:#FF2D95,color:#ffffff,stroke:#FF2D95
+    style B fill:#5CE1E6,color:#ffffff,stroke:#5CE1E6
 ```
 
 **Request lifecycle**
@@ -279,6 +261,65 @@ sequenceDiagram
 
 ---
 
+<a name="experience"></a>
+
+## Experience
+
+```mermaid
+flowchart LR
+    A["AWS APAC Solutions<br/>Architecture<br/>Jan 2025"] --> B["ML Intern<br/>TechKriti, IIT Kanpur<br/>Jan - Feb 2025"]
+    B --> C["Data Science Intern<br/>Tamizhan Skills<br/>Jun - Jul 2025"]
+    C --> D["Green Skills and Applied AI<br/>1M1B<br/>Jun - Aug 2026"]
+    D --> E["Next internship"]
+    style D fill:#FF2D95,color:#ffffff,stroke:#FF2D95
+    style E stroke-dasharray: 5 5
+```
+
+<details open>
+<summary><b>Green Skills &amp; Applied AI for Climate Action Intern</b> &nbsp;|&nbsp; 1M1B &nbsp;|&nbsp; <code>Jun 2026 - Aug 2026</code></summary>
+<br/>
+
+- Programme run with *Microsoft Elevate*, *MeitY Startup Hub* and *UP Pragya*.
+
+- Completed **70+ hours** of training in AI for climate action and green skills.
+- Built and deployed **SkillGreen**, an ESG career-readiness prediction platform, using **FastAPI, Scikit-Learn and React**.
+- Built the frontend for **authentication, resume workflows and skill-gap analysis**, later contributed to the **XERJ Corpus Hub**.
+- Extending the backend with **resume parsing and model explainability**.
+
+</details>
+
+<details>
+<summary><b>Data Science &amp; Analytics Intern</b> &nbsp;|&nbsp; Tamizhan Skills &nbsp;|&nbsp; <code>Jun 2025 - Jul 2025</code></summary>
+<br/>
+
+- Worked across the complete data workflow on **5+ datasets**.
+- Reduced dataset inconsistencies by about **25%** through outlier detection and missing-value handling.
+- Reduced data-handling time by about **40%** with vectorised NumPy operations.
+- Built **3 interactive Plotly dashboards** for data-driven analysis.
+
+</details>
+
+<details>
+<summary><b>Machine Learning Intern</b> &nbsp;|&nbsp; TechKriti, IIT Kanpur &nbsp;|&nbsp; <code>Jan 2025 - Feb 2025</code></summary>
+<br/>
+
+- Built **2 supervised learning models**: an NLP classifier and a regression model.
+- Reduced training time by about **20%** through feature selection and efficient Scikit-Learn preprocessing.
+- Ranked **Top 3** in the internal showcase and presented results to an **IIT Kanpur faculty panel**.
+
+</details>
+
+<details>
+<summary><b>AWS APAC Solutions Architecture Virtual Program</b> &nbsp;|&nbsp; Forage &nbsp;|&nbsp; <code>Jan 2025</code></summary>
+<br/>
+
+- Designed a scalable **AWS Elastic Beanstalk** hosting architecture for a simulated client requirement.
+- Presented the technical recommendation clearly to a non-technical audience.
+
+</details>
+
+---
+
 <a name="open-source"></a>
 
 ## Open Source
@@ -301,7 +342,27 @@ sequenceDiagram
 
 ---
 
-## How I Build
+<a name="impact"></a>
+
+## Impact in Numbers
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/400%2B-LeetCode%20problems-F6C85F?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/94.75%25-Model%20accuracy-FF4F87?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/70%2B-Hours%20of%20climate%20AI-19C6C2?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/40%25-Faster%20data%20handling-FF6B6B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/25%25-Fewer%20data%20inconsistencies-F6C85F?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/20%25-Shorter%20training%20time-FF4F87?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/5%2C700%2B-Lines%20contributed%20to%20XERJ-A78BFA?style=for-the-badge"/>
+
+</div>
+
+---
+
+## From Idea to Deployment
 
 ```mermaid
 flowchart LR
@@ -309,93 +370,30 @@ flowchart LR
     B --> C["Model<br/>training and<br/>evaluation"]
     C --> D["API<br/>FastAPI +<br/>Pydantic"]
     D --> E["Deploy<br/>Docker, Render,<br/>Vercel"]
-    style A fill:#161B22,color:#ffffff,stroke:#30363D
-    style B fill:#161B22,color:#ffffff,stroke:#30363D
-    style C fill:#1F6FEB,color:#ffffff,stroke:#1F6FEB
-    style D fill:#161B22,color:#ffffff,stroke:#30363D
-    style E fill:#2EA043,color:#ffffff,stroke:#2EA043
-```
-
----
-
-<a name="skills"></a>
-
-## Skills
-
-<div align="center">
-
-**Languages and Core Tools**
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,git,github,linux,vscode" />
-
-**Machine Learning and AI**
-
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/NLP-412991?style=for-the-badge&logo=googletranslate&logoColor=white"/>
-<img src="https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-
-**Data and Visualisation**
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white"/>
-
-**Backend, Web and Deployment**
-
-<img src="https://skillicons.dev/icons?i=fastapi,react,vite,postgres,docker,aws,vercel,html,css" />
-
-</div>
-
-```mermaid
-mindmap
-  root((Jitin Kumar))
-    Machine Learning
-      Predictive Modelling
-      Feature Engineering
-      Random Forest
-      Linear Regression
-      NLP
-      Model Evaluation
-    Backend
-      FastAPI
-      Pydantic
-      REST APIs
-      PostgreSQL
-    Frontend
-      React
-      Vite
-    Deployment
-      Docker
-      AWS
-      Vercel
-      Render
-    Data
-      NumPy
-      Pandas
-      Plotly
+    style A fill:#141B4D,color:#ffffff,stroke:#8B3DFF
+    style B fill:#141B4D,color:#ffffff,stroke:#8B3DFF
+    style C fill:#FF2D95,color:#ffffff,stroke:#FF2D95
+    style D fill:#141B4D,color:#ffffff,stroke:#8B3DFF
+    style E fill:#5CE1E6,color:#ffffff,stroke:#5CE1E6
 ```
 
 ---
 
 <a name="stats"></a>
 
-
-## Github Stats and Activity
+## GitHub Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jitin2102&theme=github-compact&hide_border=true&area=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Jitin2102&bg_color=0C0D1B&color=5CE1E6&line=FF2D95&point=FF7A2F&area_color=1F1F38&hide_border=true&area=true"
     alt="Jitin Kumar's Contribution Graph"
     width="100%"
   />
 </p>
 
-
 **Contributions over the last 12 months**
 
-<img src="https://ghchart.rshah.org/1F6FEB/Jitin2102" width="100%" alt="GitHub contribution chart"/>
+<img src="https://ghchart.rshah.org/FF4F87/Jitin2102" width="100%" alt="GitHub contribution chart"/>
 
 <br/><br/>
 
@@ -407,22 +405,9 @@ mindmap
 
 <br/><br/>
 
-<a href="https://github.com/Jitin2102?tab=repositories">
-<img src="https://img.shields.io/github/followers/Jitin2102?style=for-the-badge&logo=github&label=Followers&color=1F6FEB"/>
-</a>
-<a href="https://github.com/Jitin2102/SkillGreen">
-<img src="https://img.shields.io/github/stars/Jitin2102/SkillGreen?style=for-the-badge&logo=github&label=SkillGreen%20Stars&color=2EA043"/>
-</a>
-<a href="https://github.com/Jitin2102/SkillGreen/commits">
-<img src="https://img.shields.io/github/last-commit/Jitin2102/SkillGreen?style=for-the-badge&logo=git&logoColor=white&label=Last%20Commit&color=8957E5"/>
-</a>
-<a href="https://github.com/Jitin2102/SkillGreen">
-<img src="https://img.shields.io/github/languages/top/Jitin2102/SkillGreen?style=for-the-badge&label=Top%20Language&color=D29922"/>
-</a>
+<div align="center">
 
-<br/><br/>
-
-**400+ LeetCode problems solved**
+**500+ LeetCode problems solved**
 
 <a href="https://leetcode.com/u/____jitin_2102____/">
 <img src="https://leetcard.jacoblin.cool/____jitin_2102____?theme=dark&font=Fira+Code&ext=heatmap" alt="LeetCode Stats"/>
@@ -432,7 +417,9 @@ mindmap
 
 ---
 
-## Certifications and Activities
+<a name="certifications"></a>
+
+## Certifications &amp; Activities
 
 | Certification / Activity | Organization |
 |---|---|
@@ -447,7 +434,7 @@ mindmap
 
 <div align="center">
 
-<a href="https://leetcode.com/u/____jitin_2102____/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
+<a href="https://leetcode.com/u/____jitin_2102____/"><img src="https://img.shields.io/badge/LeetCode-F6C85F?style=for-the-badge&logo=leetcode&logoColor=black"/></a>
 <a href="https://www.hackerrank.com/profile/jk9120810343"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/></a>
 <a href="https://www.kaggle.com/jitin2102"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/></a>
 <a href="https://www.geeksforgeeks.org/user/____jitin_2102____/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
@@ -465,9 +452,9 @@ mindmap
 I'm open to **internships** and collaborations in **applied ML, NLP and AI for climate and education**.
 
 <a href="https://drive.google.com/file/d/1_vufP3GvAYDZtAGpm-9_7qnFZMGvYFlr/view?usp=sharing"><img src="https://img.shields.io/badge/View%20Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="View Resume"/></a>
-<a href="https://www.linkedin.com/in/jitin2102"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:jitinkuietkanpur@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Jitin2102"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/jitin2102"><img src="https://img.shields.io/badge/LinkedIn-Connect-FF4F87?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:jitinkuietkanpur@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-FF6B8A?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Jitin2102"><img src="https://img.shields.io/badge/GitHub-Follow-242236?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -475,6 +462,6 @@ I'm open to **internships** and collaborations in **applied ML, NLP and AI for c
 
 <i>Thanks for stopping by. 🌠⭐</i>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0C0D1B,50:8B3DFF,100:FF2D95&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
